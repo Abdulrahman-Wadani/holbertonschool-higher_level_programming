@@ -1,8 +1,11 @@
 #!/usr/bin/python3
-""" python-more_classes """
+"""
+Simple rectangle!
+"""
 
 
 class Rectangle:
-    """ Rectangle """
-
+    """
+    Rectangle class
+    """
     pass
